@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #ffffff;
+  --ink: #0a0a0a;
+  --muted: #6b6b6b;
+  --tint: #f5f0ea; /* subtle sand backdrop like the screenshots */
+  --accent: #000; /* buttons black */
+  --accentText: #fff;
+  --heart: #d22d2d;
+}
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    height: 350px;
+  }
+  .hero-text {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px;
+  }
+}
+
+/* PDP */
+.pdp {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 28px;
+}
+.pdp .images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.pdp .images img {
+  border-radius: 12px;
+  height: 280px;
+  object-fit: cover;
+}
+.pdp .buy {
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 18px;
+}
+.pdp .price {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 4px 0 12px;
+}
+.btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pdp .meta {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+/* Footer */
+.footer {
+  margin-top: 40px;
+  border-top: 1px solid #eee;
+  padding: 24px 0;
+  color: var(--muted);
+  font-size: 14px;
+  background: #fafafa;
+}
